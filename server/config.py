@@ -64,7 +64,7 @@ LOG_TIER_LIMITS: dict[str, int] = {
 }
 
 TIER_LIMITS: dict[str, dict] = {
-    "free":     {"node_cap": 3,    "retention_hours": 30 * 24},
+    "free":     {"node_cap": None,    "retention_hours": 30 * 24},
     "pro":      {"node_cap": None, "retention_hours": 365 * 24},
     "business": {"node_cap": None, "retention_hours": 365 * 24},
 }
